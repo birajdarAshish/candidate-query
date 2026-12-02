@@ -1,0 +1,11 @@
+meta {
+  name: Search candidates by filters
+  type: http
+  seq: 3
+}
+
+get {
+  url: {{baseUrl}}/api/candidates/search?location={{location}}&skills={{skill}}&minYearsOfExperience={{minYearsOfExperience}}&page={{page}}&size={{size}}
+  body: none
+  auth: none
+}

@@ -1,0 +1,11 @@
+meta {
+  name: Search candidates by text
+  type: http
+  seq: 2
+}
+
+get {
+  url: {{baseUrl}}/api/candidates/search?q={{searchTerm}}&page={{page}}&size={{size}}
+  body: none
+  auth: none
+}
